@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>FIELTRIX</title>
+<link>https://willian-yudy-f.github.io/blog/</link>
+<description>There is no spoon, only data. Technology explained plainly, with proof. By Willian Yudy Futema, Sydney.</description>
+<language>en</language>
+<item>
+<title>What FIELTRIX Is — and How It Is Made</title>
+<link>https://willian-yudy-f.github.io/blog/what-is-fieltrix.html</link>
+<pubDate>Sun, 27 Dec 2026 00:00:00 +1100</pubDate>
+<description>Plain-language technology, analogies from my life, made by a human with AI help — openly.</description>
+</item>
+<item>
+<title>Why FIELTRIX</title>
+<link>https://willian-yudy-f.github.io/blog/why-fieltrix.html</link>
+<pubDate>Sun, 27 Dec 2026 00:00:00 +1100</pubDate>
+<description>Eight bytes of a name: Fiel, Matrix, metrics — and what this blog will be.</description>
+</item>
+</channel>
+</rss>
